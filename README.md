@@ -1,18 +1,51 @@
-# Andres Lopez | QA Engineer
+# Andres Lopez
 
-Quality assurance engineer based in Honduras, with 4+ years of professional software testing experience and an Informatics degree in progress at CEUTEC. Interested in remote QA, test automation, API testing, mobile engineering and AI-assisted quality engineering.
+**QA Engineer · Web & Mobile Test Automation · API Testing**
 
-## Selected work
+Honduras | Open to remote opportunities | 4+ years in professional software quality assurance
 
-- [Web & Android automation](https://github.com/andresedu1996/QA_Examples) — Selenium WebDriver, Appium, WebdriverIO, Mocha, Chai and Page Object Model.
-- [Playwright & TypeScript demo](https://github.com/andresedu1996/QA_Examples/tree/main/portfolio/playwright-typescript) — independent browser and API testing exercise.
-- [AI quality evaluation demo](https://github.com/andresedu1996/QA_Examples/tree/main/portfolio/ai-evaluation) — reference-based checks and synthetic negative controls.
-- [Cross-platform CI/CD](https://github.com/andresedu1996/so-final-ci-cd) — academic GitHub Actions, Jest and Supertest.
-- [PokeStats](https://github.com/andresedu1996/PokeApi-test) — academic Flutter/Dart mobile project.
-- [CarPool CEUTEC](https://github.com/andresedu1996/carpool-ceutec) — academic React and Firebase application.
+[![Portfolio QA checks](https://github.com/andresedu1996/QA_Examples/actions/workflows/portfolio-tests.yml/badge.svg?branch=main)](https://github.com/andresedu1996/QA_Examples/actions/workflows/portfolio-tests.yml)
 
-## Technical focus
+I combine functional, regression, exploratory and REST API testing with project-based web and Android automation. My background includes banking and payment workflows, defect investigation, security remediation validation and collaboration with engineering teams. I am completing a Bachelor's degree in Informatics at CEUTEC.
 
-Manual and automated testing | REST APIs | JavaScript and TypeScript | Android and mobile QA | SQL | CI/CD | AI-assisted testing
+## Start here
 
-Portfolio projects include academic, personal and AI-assisted work; they are separate from professional employment experience. No employer code or production data is intentionally included.
+| Portfolio project | Technical focus | Evidence |
+| --- | --- | --- |
+| [Playwright + TypeScript](https://github.com/andresedu1996/QA_Examples/tree/main/portfolio/playwright-typescript) | Browser and REST API tests, Page Object Model, positive/negative scenarios | [QA case study](case-studies/web-api-qa.md) · [CI results](https://github.com/andresedu1996/QA_Examples/actions/runs/47279214260) |
+| [AI Quality Evaluation](https://github.com/andresedu1996/QA_Examples/tree/main/portfolio/ai-evaluation) | Python, reference datasets, deterministic checks and negative controls | [Evaluation case study](case-studies/ai-quality.md) |
+| [Cross-platform CI/CD](https://github.com/andresedu1996/so-final-ci-cd) | Academic project: GitHub Actions, Jest, Supertest, coverage and security scans | [Workflows](https://github.com/andresedu1996/so-final-ci-cd/actions) |
+| [PokeStats](https://github.com/andresedu1996/PokeApi-test) | Academic mobile project: Flutter, Dart, HTTP and Firebase | [Source and setup](https://github.com/andresedu1996/PokeApi-test#readme) |
+
+## Verified portfolio results
+
+| Check | Result |
+| --- | --- |
+| Playwright web and API regression | **7 / 7 passed** (local execution) |
+| TypeScript type check | **Passed** |
+| Python evaluator unit tests | **5 / 5 passed** |
+| Positive synthetic AI fixtures | **7 / 7 passed** |
+| Negative synthetic AI fixtures | **7 / 7 deliberately failing cases detected** |
+| GitHub Actions | **Both jobs passed** in the [verified CI run](https://github.com/andresedu1996/QA_Examples/actions/runs/47279214260) |
+
+[Read the execution summary](https://github.com/andresedu1996/QA_Examples/blob/main/portfolio/REPORTS.md). Reports are available as workflow artifacts subject to retention.
+
+## Technical toolkit
+
+| Area | Tools and practices |
+| --- | --- |
+| QA & test design | Functional, regression, exploratory, E2E, UAT, test planning, defect reporting |
+| Web & mobile automation | Selenium WebDriver, Appium, WebdriverIO, Playwright, Cypress (foundational), Page Object Model, Mocha, Chai |
+| API & data | Postman, Swagger, REST, HTTP, JSON, SQL, PostgreSQL |
+| Languages | JavaScript, TypeScript, Python, Java, Kotlin |
+| Development projects | React, Node.js, Express, Flutter, Dart, React Native, Expo, Firebase |
+| CI/CD | Git, GitHub Actions, Jest, Supertest |
+| AI-assisted workflows | Claude Code, ChatGPT, test design and critical verification |
+
+## What I'm looking for
+
+Remote QA Engineer, Software Test Engineer, QA Automation, Mobile QA, API QA and Technical Product Support opportunities.
+
+## About the portfolio
+
+The examples include academic, personal and AI-assisted work, separate from my paid QA experience. The newer QA demos use synthetic data; the AI evaluation results concern authored fixtures, not a live model's performance. See each case study for scope and limitations.
